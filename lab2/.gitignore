@@ -1,0 +1,5 @@
+postgres
+pgadmin/azurecredentialcache/
+pgadmin/sessions/
+pgadmin/storage/
+pgadmin/pgadmin4.db
